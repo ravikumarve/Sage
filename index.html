@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Study Assistant | Learn Anything with AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-brain"></i>
+                <span>StudyAI</span>
+            </div>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#explain">Explain</a>
+                <a href="#quiz">Quiz</a>
+                <a href="#summarize">Summarize</a>
+                <a href="#chat">Chat</a>
+                <a href="#image-generator">Images</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Your Personal <span class="highlight">AI Study Assistant</span></h1>
+            <p>Learn anything faster with AI-powered explanations, quizzes, and summaries - 100% FREE!</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>Instant Explanations</h3>
+                    <p>Complex topics made simple</p>
+                </div>
+                <div class="stat">
+                    <i class="fas fa-question-circle"></i>
+                    <h3>Smart Quizzes</h3>
+                    <p>Test your knowledge</p>
+                </div>
+                <div class="stat">
+                    <i class="fas fa-image"></i>
+                    <h3>Image Generator</h3>
+                    <p>Create study diagrams</p>
+                </div>
+            </div>
+            <a href="#explain" class="cta-button">Start Learning Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="hero-image">
+            <div class="ai-orb">
+                <i class="fas fa-robot"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Explain Section -->
+        <section id="explain" class="section">
+            <h2><i class="fas fa-comment-dots"></i> Explain Any Concept</h2>
+            <p class="section-subtitle">Get simple explanations for any topic at your level</p>
+            
+            <div class="explain-container">
+                <div class="input-card">
+                    <div class="input-group">
+                        <label for="topic"><i class="fas fa-book"></i> What do you want to learn?</label>
+                        <input type="text" id="topic" placeholder="e.g., Quantum Physics, Python Functions, Photosynthesis...">
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="level"><i class="fas fa-user-graduate"></i> Your Level</label>
+                        <select id="level">
+                            <option value="beginner">Beginner (New to topic)</option>
+                            <option value="intermediate">Intermediate (Some knowledge)</option>
+                            <option value="advanced">Advanced (Deep understanding)</option>
+                        </select>
+                    </div>
+                    
+                    <button id="explain-btn" class="action-button">
+                        <i class="fas fa-magic"></i> Explain This Concept
+                    </button>
+                </div>
+                
+                <div class="output-card">
+                    <div class="output-header">
+                        <h3><i class="fas fa-lightbulb"></i> AI Explanation</h3>
+                        <div class="loading hidden" id="explain-loading">
+                            <div class="spinner"></div>
+                            <span>AI is thinking...</span>
+                        </div>
+                    </div>
+                    <div id="explain-output" class="output-content">
+                        <div class="empty-state">
+                            <i class="fas fa-comment-alt"></i>
+                            <p>Your explanation will appear here</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz" class="section">
+            <h2><i class="fas fa-question-circle"></i> Generate Quiz</h2>
+            <p class="section-subtitle">Test your knowledge with AI-generated questions</p>
+            
+            <div class="quiz-container">
+                <div class="input-card">
+                    <div class="input-group">
+                        <label for="quiz-topic"><i class="fas fa-book"></i> Quiz Topic</label>
+                        <input type="text" id="quiz-topic" placeholder="e.g., World History, JavaScript, Biology...">
+                    </div>
+                    
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label for="quiz-count"><i class="fas fa-list-ol"></i> Number of Questions</label>
+                            <input type="number" id="quiz-count" min="1" max="10" value="5">
+                        </div>
+                        
+                        <div class="input-group">
+                            <label for="difficulty"><i class="fas fa-chart-line"></i> Difficulty</label>
+                            <select id="difficulty">
+                                <option value="easy">Easy</option>
+                                <option value="medium" selected>Medium</option>
+                                <option value="hard">Hard</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <button id="quiz-btn" class="action-button">
+                        <i class="fas fa-play"></i> Generate Quiz
+                    </button>
+                </div>
+                
+                <div class="output-card">
+                    <div class="output-header">
+                        <h3><i class="fas fa-clipboard-list"></i> Your Quiz</h3>
+                        <div class="loading hidden" id="quiz-loading">
+                            <div class="spinner"></div>
+                            <span>Generating quiz...</span>
+                        </div>
+                    </div>
+                    <div id="quiz-output" class="output-content">
+                        <div class="empty-state">
+                            <i class="fas fa-pencil-alt"></i>
+                            <p>Your quiz will appear here</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Summarize Section -->
+        <section id="summarize" class="section">
+            <h2><i class="fas fa-file-contract"></i> Summarize Notes</h2>
+            <p class="section-subtitle">Upload or paste your notes for AI-powered summarization</p>
+            
+            <div class="summarize-container">
+                <div class="input-card">
+                    <div class="input-group">
+                        <label for="notes"><i class="fas fa-sticky-note"></i> Your Notes</label>
+                        <textarea id="notes" rows="10" placeholder="Paste your lecture notes, article, or study material here..."></textarea>
+                    </div>
+                    
+                    <div class="file-upload">
+                        <input type="file" id="file-input" accept=".txt">
+                        <label for="file-input" class="file-button">
+                            <i class="fas fa-upload"></i> Upload File
+                        </label>
+                        <span id="file-name">No file chosen</span>
+                    </div>
+                    
+                    <button id="summarize-btn" class="action-button">
+                        <i class="fas fa-compress-alt"></i> Summarize Notes
+                    </button>
+                </div>
+                
+                <div class="output-card">
+                    <div class="output-header">
+                        <h3><i class="fas fa-file-alt"></i> Summary</h3>
+                        <div class="loading hidden" id="summarize-loading">
+                            <div class="spinner"></div>
+                            <span>Summarizing...</span>
+                        </div>
+                    </div>
+                    <div id="summarize-output" class="output-content">
+                        <div class="empty-state">
+                            <i class="fas fa-file-medical-alt"></i>
+                            <p>Your summary will appear here</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chat Section -->
+        <section id="chat" class="section">
+            <h2><i class="fas fa-comments"></i> Study Chat Assistant</h2>
+            <p class="section-subtitle">Ask anything about your studies in real-time</p>
+            
+            <div class="chat-container">
+                <div class="chat-header">
+                    <div class="chat-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="chat-info">
+                        <h3>Study AI Assistant</h3>
+                        <p>Online • Ready to help</p>
+                    </div>
+                </div>
+                
+                <div class="chat-messages" id="chat-messages">
+                    <div class="message ai-message">
+                        <div class="message-avatar">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="message-content">
+                            <p>Hello! I'm your AI Study Assistant. I can help you with:</p>
+                            <ul>
+                                <li>Explaining complex concepts</li>
+                                <li>Generating practice quizzes</li>
+                                <li>Summarizing your notes</li>
+                                <li>Answering specific questions</li>
+                                <li>Creating study images</li>
+                            </ul>
+                            <p>What would you like to learn about today?</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="chat-input">
+                    <input type="text" id="chat-input" placeholder="Ask me anything about your studies...">
+                    <button id="send-btn">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+                
+                <div class="chat-suggestions">
+                    <button class="suggestion-btn" data-question="Explain machine learning in simple terms">
+                        Explain ML
+                    </button>
+                    <button class="suggestion-btn" data-question="Give me a quiz on Python basics">
+                        Python Quiz
+                    </button>
+                    <button class="suggestion-btn" data-question="How to study effectively for exams?">
+                        Study Tips
+                    </button>
+                    <button class="suggestion-btn" data-question="Create a diagram of the solar system">
+                        Space Diagram
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Image Generator Section -->
+        <section id="image-generator" class="section">
+            <h2><i class="fas fa-image"></i> Study Image Generator</h2>
+            <p class="section-subtitle">Generate visual aids for your studies</p>
+            
+            <div class="image-container">
+                <div class="input-card">
+                    <div class="input-group">
+                        <label for="image-prompt"><i class="fas fa-paint-brush"></i> Describe the study image you need:</label>
+                        <input type="text" id="image-prompt" placeholder="e.g., Photosynthesis diagram, Math equations, Historical timeline...">
+                    </div>
+                    
+                    <button id="generate-image-btn" class="action-button">
+                        <i class="fas fa-magic"></i> Generate Study Image
+                    </button>
+                </div>
+                
+                <div class="output-card">
+                    <div class="output-header">
+                        <h3><i class="fas fa-image"></i> Generated Image</h3>
+                        <div class="loading hidden" id="image-loading">
+                            <div class="spinner"></div>
+                            <span>Creating your image...</span>
+                        </div>
+                    </div>
+                    <div id="image-output" class="output-content">
+                        <div class="empty-state">
+                            <i class="fas fa-image"></i>
+                            <p>Your generated image will appear here</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-brain"></i> StudyAI</h3>
+                <p>Your personal AI-powered study companion</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-discord"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Features</h4>
+                <a href="#explain">Concept Explanation</a>
+                <a href="#quiz">Quiz Generator</a>
+                <a href="#summarize">Note Summarization</a>
+                <a href="#chat">Study Chat</a>
+                <a href="#image-generator">Image Generator</a>
+            </div>
+            <div class="footer-section">
+                <h4>Subjects</h4>
+                <a href="#">Computer Science</a>
+                <a href="#">Mathematics</a>
+                <a href="#">Science</a>
+                <a href="#">Languages</a>
+            </div>
+            <div class="footer-section">
+                <h4>Powered By</h4>
+                <div class="powered-by">
+                    <i class="fas fa-cloud"></i>
+                    <span>Puter.com AI</span>
+                </div>
+                <p class="disclaimer">100% Free AI-powered study assistant. Always verify important information.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 StudyAI Assistant. Built with ❤️ for learners everywhere.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
