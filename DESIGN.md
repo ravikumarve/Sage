@@ -1,4 +1,4 @@
-# StudyAI — Design System
+# Sage — Design System
 
 ## Register
 

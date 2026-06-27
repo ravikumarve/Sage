@@ -1,4 +1,4 @@
-# StudyAI — Architecture Documentation Suite
+# Sage — Architecture Documentation Suite
 
 > Complete blueprint for building a production-grade AI-powered study assistant.
 

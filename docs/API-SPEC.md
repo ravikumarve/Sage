@@ -1,4 +1,4 @@
-# StudyAI API Specification
+# Sage API Specification
 
 > **Version:** 1.0.0
 > **Status:** Draft — currently unversioned (`/api/`), planned migration to `/api/v1/`

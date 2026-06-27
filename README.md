@@ -1,6 +1,6 @@
-# Study AI Assistant
+# Sage
 
-An AI-powered study assistant web application that helps students learn, practice, and retain knowledge through interactive explanations, quizzes, summaries, and visual aids.
+An AI-powered study assistant that helps students learn, practice, and retain knowledge through interactive explanations, quizzes, summaries, and visual aids.
 
 ## Features
 

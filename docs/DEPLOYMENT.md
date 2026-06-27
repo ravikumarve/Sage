@@ -1,6 +1,6 @@
-# Deployment & Operations Guide — StudyAI
+# Deployment & Operations Guide — Sage
 
-> **StudyAI** is an AI-powered study assistant: Flask backend, vanilla JS frontend, Puter.com free AI API.
+> **Sage** is an AI-powered study assistant: Flask backend, vanilla JS frontend, Puter.com free AI API.
 
 ---
 
@@ -354,7 +354,7 @@ jobs:
         with:
           payload: |
             {
-              "text": "🚨 StudyAI deploy failed!"
+              "text": "🚨 Sage deploy failed!"
             }
         env:
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK }}
@@ -489,7 +489,7 @@ grafana:
 
 ### SQLite Backup Strategy
 
-Currently StudyAI has no database (all state is ephemeral). If SQLite is added:
+Currently Sage has no database (all state is ephemeral). If SQLite is added:
 
 ```bash
 #!/bin/bash
@@ -769,7 +769,7 @@ File: `deploy/studyai.service`
 
 ```ini
 [Unit]
-Description=StudyAI Flask Application
+Description=Sage Flask Application
 After=network.target redis-server.service
 Wants=redis-server.service
 

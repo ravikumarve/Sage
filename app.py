@@ -424,7 +424,7 @@ def generate_image():
 def health_check():
     return jsonify({
         "status": "healthy", 
-        "service": "Study AI Assistant",
+        "service": "Sage",
         "ai_provider": "Puter.com (Free)"
     })
 

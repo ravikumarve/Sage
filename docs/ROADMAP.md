@@ -1,4 +1,4 @@
-# StudyAI — Development Roadmap
+# Sage — Development Roadmap
 
 > **Version:** 1.0  
 > **Status:** Active  
@@ -101,7 +101,7 @@ Establish project hygiene, fix security issues, set up development infrastructur
 | 0.2 | **Create `.gitignore`** | Ignore: `.env`, `__pycache__/`, `*.pyc`, `.DS_Store`, `*.db`, `venv/`, `.idea/`, `.vscode/` | 0.5 |
 | 0.3 | **Create `.env.example`** | Template: `PORT=5000`, `FLASK_DEBUG=False`, `FLASK_SECRET_KEY=change-me`, `DATABASE_PATH=study.db` | 0.5 |
 | 0.4 | **Fix static file path** | `app.py:13` uses `static_folder='../frontend'` but all static files are in the project root. Change to `static_folder='.'` or remove the arg and let Flask default to `static/`. | 1.0 |
-| 0.5 | **Initialize Git repository** | `git init`, `git add -A`, `git commit -m "chore: initial commit — StudyAI MVP"`. Create `main` branch. | 0.5 |
+| 0.5 | **Initialize Git repository** | `git init`, `git add -A`, `git commit -m "chore: initial commit — Sage MVP"`. Create `main` branch. | 0.5 |
 | 0.6 | **Remove duplicate README section** | Lines 123–128 duplicate the Rate Limiting section. Consolidate into one. | 0.5 |
 | 0.7 | **Create CHANGELOG.md** | Follow [Keep a Changelog](https://keepachangelog.com/) format. Initial entry: `v0.1.0 — MVP`. | 1.0 |
 | 0.8 | **Add MIT LICENSE file** | Standard MIT license template with copyright for project owner. | 0.5 |
@@ -379,7 +379,7 @@ CREATE TABLE saved_content (
 ## Phase 4: Learning Tools (Weeks 8–10)
 
 ### Objective
-Build the features that make StudyAI a genuine learning platform: spaced repetition, export capabilities, progress tracking, and study guide generation.
+Build the features that make Sage a genuine learning platform: spaced repetition, export capabilities, progress tracking, and study guide generation.
 
 ### Success Criteria
 - [ ] FSRS-5 spaced repetition algorithm integrated
@@ -456,7 +456,7 @@ class FSRS:
 ## Phase 5: PWA & Mobile (Weeks 11–12)
 
 ### Objective
-Make StudyAI installable, offline-capable, and touch-friendly. Reach the PWA checklist for Lighthouse >90.
+Make Sage installable, offline-capable, and touch-friendly. Reach the PWA checklist for Lighthouse >90.
 
 ### Success Criteria
 - [ ] Service worker caches static assets (HTML, CSS, JS, fonts, icons)
@@ -476,7 +476,7 @@ Make StudyAI installable, offline-capable, and touch-friendly. Reach the PWA che
 | 5.3 | **Service worker with Workbox** | Use Workbox webpack plugin (or precache-manifest). Cache strategy: StaleWhileRevalidate for API calls, CacheFirst for static assets. | 4.0 |
 | 5.4 | **Offline fallback page** | Create `offline.html` that shows cached content and explains limited functionality. | 2.0 |
 | 5.5 | **Offline review queue** | Use IndexedDB to queue review ratings when offline. Sync to server when connection restores. | 5.0 |
-| 5.6 | **Install prompt** | Listen for `beforeinstallprompt` event. Show "Install StudyAI" banner. | 1.5 |
+| 5.6 | **Install prompt** | Listen for `beforeinstallprompt` event. Show "Install Sage" banner. | 1.5 |
 | 5.7 | **Touch optimization audit** | Audit all interactive elements for minimum 48×48px touch targets. Fix any undersized buttons/links. | 2.0 |
 | 5.8 | **Responsive improvements** | Test on 320px, 375px, 414px, 768px widths. Fix overflow, text cutoff, menu behavior. | 3.0 |
 | 5.9 | **Network status indicator** | Show online/offline badge in header. Disable API-dependent features when offline. | 2.0 |

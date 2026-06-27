@@ -1,6 +1,6 @@
-# Security Architecture — StudyAI
+# Security Architecture — Sage
 
-> **StudyAI** is an AI-powered study assistant: Flask backend, vanilla JS frontend, Puter.com free AI API.
+> **Sage** is an AI-powered study assistant: Flask backend, vanilla JS frontend, Puter.com free AI API.
 > This document covers threat model, current posture, hardening plan, and remediation timeline.
 
 ---

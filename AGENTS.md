@@ -1,10 +1,10 @@
-# AGENTS.md - Study AI Assistant
+# AGENTS.md - Sage
 
 This file provides guidelines for AI coding agents working in this repository.
 
 ## Project Overview
 
-**StudyAI** is an AI-powered study assistant web application with a Python Flask backend and vanilla JavaScript frontend.
+**Sage** is an AI-powered study companion web application with a Python Flask backend and vanilla JavaScript frontend.
 
 ### Tech Stack
 - **Backend**: Python 3 + Flask + Flask-CORS + Requests
@@ -233,7 +233,7 @@ On error:
 ---
 ## 💾 Session Memory Ledger — Last Updated: 2026-06-27
 
-### [2026-06-27 13:30] — StudyAI Architecture Documentation Suite (Full PRD + Blueprint)
+### [2026-06-27 13:30] — Sage Architecture Documentation Suite (Full PRD + Blueprint)
 - **State**: Success — All 8 documents generated (7,061 lines / 268KB total)
 - **MCP Data Used**: code_tree (AST analysis), grep_app (pattern research), websearch (Puter.com API docs)
 - **Agency Agents Deployed**:

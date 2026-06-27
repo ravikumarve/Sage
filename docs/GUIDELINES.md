@@ -1,4 +1,4 @@
-# StudyAI — Development Guidelines
+# Sage — Development Guidelines
 
 > **Version:** 1.0  
 > **Status:** Active  
@@ -765,7 +765,7 @@ def generate_quiz(self, topic: str, num_questions: int = 5,
 
 ```javascript
 /**
- * Make an API call to the StudyAI backend.
+ * Make an API call to the Sage backend.
  *
  * Handles loading state, rate limiting, and error display.
  *

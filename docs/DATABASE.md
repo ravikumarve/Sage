@@ -1,4 +1,4 @@
-# StudyAI Database Schema Design
+# Sage Database Schema Design
 
 > **Status:** Draft — Planned
 > **Engine:** SQLite (development) → PostgreSQL (production)
@@ -398,7 +398,7 @@ V009__create_indexes.sql
 
 ```python
 """
-Migration runner for StudyAI.
+Migration runner for Sage.
 Usage: python migrate.py up   # apply all pending
        python migrate.py down  # rollback last batch
        python migrate.py status

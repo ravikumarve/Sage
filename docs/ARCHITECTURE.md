@@ -1,4 +1,4 @@
-# StudyAI — Software Architecture Document
+# Sage — Software Architecture Document
 
 **Version:** 1.0  
 **Date:** 2026-06-27  
@@ -25,7 +25,7 @@
 
 ## 1. System Overview
 
-StudyAI is a single-page web application that uses a free AI provider (Puter.com) to deliver four core study utilities: concept explanation, quiz generation, note summarization, interactive chat, and educational image generation.
+Sage is a single-page web application that uses a free AI provider (Puter.com) to deliver four core study utilities: concept explanation, quiz generation, note summarization, interactive chat, and educational image generation.
 
 ### 1.1 Purpose
 
@@ -49,11 +49,11 @@ Provide students and self-learners with a zero-cost, zero-configuration AI study
 
 ```
 +------------------------------------------------------------------+
-|                         StudyAI System                            |
+|                         Sage System                            |
 |                                                                   |
 |    +-------------------+       +-------------------------+        |
 |    |                   |       |                         |        |
-|    |    Student        +------>+    StudyAI Web App      |        |
+|    |    Student        +------>+    Sage Web App      |        |
 |    |    (User)         |       |    (Flask + Vanilla JS) |        |
 |    |                   |       |                         |        |
 |    +-------------------+       +----------+--------------+        |
@@ -73,7 +73,7 @@ Provide students and self-learners with a zero-cost, zero-configuration AI study
 
 ```
 +-----------------------------------------------------------------------------+
-|                          StudyAI Architecture                                |
+|                          Sage Architecture                                |
 |                                                                             |
 |  +-------------------+     +-----------------------+     +----------------+ |
 |  |                   |     |                       |     |                | |
@@ -151,7 +151,7 @@ Provide students and self-learners with a zero-cost, zero-configuration AI study
 
 ### 3.1 Pattern: Modular Monolith
 
-StudyAI uses a **modular monolith** architecture within a single Flask process. The `StudyAssistant` class encapsulates all business logic, while Flask route handlers act as a thin HTTP adapter layer.
+Sage uses a **modular monolith** architecture within a single Flask process. The `StudyAssistant` class encapsulates all business logic, while Flask route handlers act as a thin HTTP adapter layer.
 
 ```
 Architecture Diagram:
@@ -915,7 +915,7 @@ Puter.com Offline
 +--------------+--------------+---------------+-------------+
 
     ★★★ = Strong   ★★ = Adequate   ★ = Weak
-    Verdict: StudyAI optimizes for Simplicity above all else.
+    Verdict: Sage optimizes for Simplicity above all else.
 ```
 
 ---

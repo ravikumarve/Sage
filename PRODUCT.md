@@ -1,8 +1,8 @@
-# StudyAI — Product Context
+# Sage — Product Context
 
 ## Scene
 
-A college student in a dim dorm room at 11pm, laptop open, trying to understand oxidative phosphorylation before tomorrow's biochemistry exam. They've reread the same paragraph four times. They open StudyAI, type "explain oxidative phosphorylation like I'm 10," and get a clear, conversational breakdown with a follow-up quiz. Fifteen minutes later they can explain it to their roommate. The interface fades into the background; the learning is the experience.
+A college student in a dim dorm room at 11pm, laptop open, trying to understand oxidative phosphorylation before tomorrow's biochemistry exam. They've reread the same paragraph four times. They open Sage, type "explain oxidative phosphorylation like I'm 10," and get a clear, conversational breakdown with a follow-up quiz. Fifteen minutes later they can explain it to their roommate. The interface fades into the background; the learning is the experience.
 
 ## North Star
 

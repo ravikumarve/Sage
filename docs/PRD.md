@@ -1,4 +1,4 @@
-# Product Requirements Document: StudyAI
+# Product Requirements Document: Sage
 
 | **Document Status** | **Owner** | **Last Updated** | **Version** |
 |---|---|---|---|
@@ -8,7 +8,7 @@
 
 ## Executive Summary
 
-StudyAI is an AI-powered study assistant that helps students learn faster through interactive explanations, adaptive quizzes, note summarization, and conversational tutoring — **all 100% free, with no API key required**. Unlike subscription-based competitors (Chegg, Quizlet Plus), StudyAI removes every financial barrier to AI-assisted learning. The MVP (explanations, quizzes, summaries, chat, image generation) is live at ~2,400 lines of code. This PRD defines the path from MVP to a production-grade platform.
+Sage is an AI-powered study assistant that helps students learn faster through interactive explanations, adaptive quizzes, note summarization, and conversational tutoring — **all 100% free, with no API key required**. Unlike subscription-based competitors (Chegg, Quizlet Plus), Sage removes every financial barrier to AI-assisted learning. The MVP (explanations, quizzes, summaries, chat, image generation) is live at ~2,400 lines of code. This PRD defines the path from MVP to a production-grade platform.
 
 ---
 
@@ -47,7 +47,7 @@ Students face three interconnected barriers to effective studying:
 
 ### 2.1 Product Vision
 
-> *"StudyAI is the default study companion for every student — free, intelligent, and always available."*
+> *"Sage is the default study companion for every student — free, intelligent, and always available."*
 
 ### 2.2 Strategic Goals (OKRs)
 
@@ -236,7 +236,7 @@ These are explicitly **out of scope** for the next 12 months:
 #### Flow 1: Study Session (Happy Path)
 
 ```
-1. Student opens StudyAI → lands on Hero with "Start Learning Now" CTA
+1. Student opens Sage → lands on Hero with "Start Learning Now" CTA
 2. Scrolls to Explain section → enters "Photosynthesis"
 3. Selects "Beginner" level → clicks "Explain This Concept"
 4. Loading spinner appears → AI renders explanation in ~2-5s
@@ -481,7 +481,7 @@ The current 30 req/min is reasonable for MVP but forces users to wait during act
 
 ### 7.4 Monetization Strategy
 
-StudyAI is **free forever** for core features. To remain sustainable:
+Sage is **free forever** for core features. To remain sustainable:
 
 | Feature | Free Tier | Potential Premium (Future) |
 |---|---|---|
@@ -508,7 +508,7 @@ Potential revenue sources (all optional, user-initiated):
 
 ### 8.1 Competitive Analysis
 
-| Feature | StudyAI | Quizlet | Chegg | Khan Academy | ChatGPT |
+| Feature | Sage | Quizlet | Chegg | Khan Academy | ChatGPT |
 |---|---|---|---|---|---|
 | **Price** | **Free** | Free (limited) / $35.99/yr | $15.95/mo | Free | Free (limited) / $20/mo |
 | **AI Explanations** | ✓ 3 levels | ✗ | ✓ | ✓ Limited | ✓ Generic |
@@ -522,7 +522,7 @@ Potential revenue sources (all optional, user-initiated):
 | **Export** | v2 (PDF, Anki) | ✓ (Flashcards) | ✗ | ✗ | ✗ |
 | **Open Source** | ✓ | ✗ | ✗ | ✗ | ✗ |
 
-**StudyAI's unique advantage**: The *only* free, open-source AI study assistant that combines explanations, quizzes, summaries, chat, and image generation in one tool — with no API key, no account required, and export to industry-standard formats.
+**Sage's unique advantage**: The *only* free, open-source AI study assistant that combines explanations, quizzes, summaries, chat, and image generation in one tool — with no API key, no account required, and export to industry-standard formats.
 
 ### 8.2 Glossary
 
